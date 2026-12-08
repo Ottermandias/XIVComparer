@@ -1,0 +1,15 @@
+﻿<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+
+    <PropertyGroup>
+        <AssemblyTitle>XIVComparer</AssemblyTitle>
+        <OutputType>Exe</OutputType>
+        <OutputPath>bin\$(Configuration)\</OutputPath>
+        <SuppressNETCoreSdkPreviewMessage>true</SuppressNETCoreSdkPreviewMessage>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <Use_DalamudPackager>false</Use_DalamudPackager>
+        <Use_Dalamud_ImGui>false</Use_Dalamud_ImGui>
+    </PropertyGroup>
+
+</Project>

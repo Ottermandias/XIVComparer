@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="XIVComparer/XIVComparer.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+</Solution>
