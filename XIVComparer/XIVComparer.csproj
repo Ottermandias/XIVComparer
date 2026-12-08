@@ -12,4 +12,21 @@
         <Use_Dalamud_ImGui>false</Use_Dalamud_ImGui>
     </PropertyGroup>
 
+    <ItemGroup>
+        <ProjectReference Include="..\Luna\Luna\Luna.csproj" />
+        <ProjectReference Include="..\Penumbra.GameData\Penumbra.GameData.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Reference Include="Lumina">
+            <HintPath>$(AppData)\XIVLauncher\addon\Hooks\dev\Lumina.dll</HintPath>
+        </Reference>
+        <Reference Include="Microsoft.Extensions.ObjectPool">
+            <HintPath>$(AppData)\XIVLauncher\addon\Hooks\dev\Microsoft.Extensions.ObjectPool.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="System.CommandLine" Version="3.0.0" />
+    </ItemGroup>
 </Project>

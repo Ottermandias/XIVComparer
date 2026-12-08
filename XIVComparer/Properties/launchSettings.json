@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "XIVComparer": {
+      "commandName": "Project",
+      "commandLineArgs": "-d E:\\FFXIV\\game\\sqpack\r\n-n E:\\EC\\game\\sqpack\r\n-o E:\\XIVComparerTest\r\n-g face"
+    }
+  }
+}

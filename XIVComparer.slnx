@@ -1,8 +1,24 @@
 <Solution>
-  <Project Path="XIVComparer/XIVComparer.csproj">
-    <Platform Project="x64" />
-  </Project>
+  <Folder Name="/Solution Items/" />
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
+  <Project Path="Luna/Luna.Generators/Luna.Generators.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="Luna/Luna/Luna.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="Penumbra.Api/Penumbra.Api.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="Penumbra.GameData/Penumbra.GameData.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="Penumbra.String/Penumbra.String.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="XIVComparer/XIVComparer.csproj">
+    <Platform Project="x64" />
+  </Project>
 </Solution>
